@@ -1,0 +1,14 @@
+{
+  "events": [
+    {
+     "nom": "El Becha",
+       "typedecuisine": "Cuisine itlienne",
+        "notemoyenne":"5"
+    },
+    {
+        "nom": "Malga",
+        "typedecuisine": "Cuisine Tunisienne",
+        "notemoyenne":"3"
+    }
+  ]
+}
